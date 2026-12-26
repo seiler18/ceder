@@ -63,7 +63,7 @@ Ya en verde, comprueba la URL de producción — y **no solo el index**: el fall
 clásico deja el HTML bien y el CSS en 404.
 
 ```bash
-URL="https://seiler18.github.io/ceder/"
+URL="https://jesusseiler.com/ceder/"
 curl -s -o /dev/null -w "index: %{http_code}\n" "$URL"
 CSS=$(curl -s "$URL" | grep -o 'assets/index-[^"]*\.css' | head -1)
 curl -s -o /dev/null -w "css:   %{http_code}\n" "$URL$CSS"

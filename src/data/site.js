@@ -21,7 +21,7 @@ export const site = {
   descripcion:
     'Centro de estudios que asesora a organismos públicos, empresas y gremios ' +
     'de todo Chile en consultoría, auditoría y planificación estratégica.',
-  url: 'https://seiler18.github.io/ceder/',
+  url: 'https://jesusseiler.com/ceder/',
 
   /* Armazón de navegación. Dos opciones, ambas con el mismo scroll-spy:
 

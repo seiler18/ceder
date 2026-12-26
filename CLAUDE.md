@@ -4,7 +4,7 @@ Sitio de una sola página para **Centro de Estudios de Desarrollo Regional
 CEDER SpA** (Puerto Montt, Región de Los Lagos). Perfil institucional pensado
 también para postular a licitaciones públicas.
 
-**En producción:** <https://seiler18.github.io/ceder/>
+**En producción:** <https://jesusseiler.com/ceder/>
 (repo [seiler18/ceder](https://github.com/seiler18/ceder), rama `main`; el
 workflow publica `dist/` en `gh-pages` en cada push). Cualquier push a `main`
 republica el sitio en ~2 minutos: ver la skill `desplegar`.
